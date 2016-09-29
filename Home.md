@@ -11,10 +11,11 @@ Welcome to the AC-Clock wiki!
 
 2.  <b>♬ Front page ♪</b>
  *  __note: the front page is supposed to be a single button or image with an onclick function for redirection.__ 
- * 
+  ![](https://github.com/Lone-DO/AC-Clock/blob/master/Ember.app/img/Intro_Button_example.gif)
 
 3. <b>Clock/ Main Page</b>
  * __Doesnt need working clock yet, just placeholders__
+ * ![](https://github.com/Lone-DO/AC-Clock/blob/master/Ember.app/img/Timeline/AC%20clock.gif)
  
 4. <b>Small menu div with Social/ Relative links</b>
  * __Nintendo Site, Merchandise, (insiert your twitter)__
@@ -24,6 +25,7 @@ Welcome to the AC-Clock wiki!
     * New Leaf Theme
     * City Folk Theme
     * Original Gamecube Theme
+     ![](https://github.com/Lone-DO/AC-Clock/blob/master/Ember.app/img/theme-history%20example%20(from%20site).png)
 
 6. <b>Create Dynamic Script</b>
  * __Must have features and Ideals__
